@@ -30,7 +30,6 @@ dependencies:
   cupertino_icons: ^1.0.6
   flutter:
     sdk: flutter
-  fluttertoast: ^8.2.2
   surveysparrow_flutter_sdk:
     path: ../
 
@@ -90,3 +89,7 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/custom-fonts/#from-packages
+
+# file_picker 11.x does not compile under AGP 9 with android.builtInKotlin=false.
+dependency_overrides:
+  file_picker: ^13.4.0
